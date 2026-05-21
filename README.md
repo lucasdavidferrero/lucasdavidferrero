@@ -5,9 +5,9 @@
 - LinkedIn: https://www.linkedin.com/in/lucas-david-ferrero/
 - Website: https://lucasferrero.me/
 
-<div align="center">
+<!--<div align="center">
 	<img width="1024" src="https://i.imgur.com/wEUyXFy.png" />
-</div>
+</div>-->
 
 
 
